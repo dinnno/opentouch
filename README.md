@@ -68,6 +68,7 @@ python build_label_data.py \
     --input-dir data \
     --output-dir preprocessed_data/classification_peak \
     --label-mapping-path final_annotations \
+    
     --label-column action \
     --frame-index-column peak_idx \
     --temporal-radius 10
